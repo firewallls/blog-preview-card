@@ -1,0 +1,78 @@
+@font-face {
+    font-family: 'Figtree-ExtraBold';
+    src: url(assets/fonts/static/Figtree-ExtraBold.ttf);
+}
+
+@font-face {
+    font-family: 'Figtree-Medium';
+    src: url(assets/fonts/static/Figtree-Medium.ttf);
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    position: relative;
+    background-color: #F4D04E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card{
+    height: 522px;
+    width: 384px;
+    display: flex;
+    position: relative;
+    background-color: white;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    gap: 24px;
+    border-radius: 20px;
+    box-shadow: 10px 10px #111111;
+}
+
+.card .blog-image {
+    display: flex;
+    position: relative;
+}
+
+.card .blog-image img{
+    display: flex;
+    position: relative;
+    border-radius: 10px;
+}
+
+.card .blog-content .Learning{
+    background-color: #F4D04E;
+    width: 82px;
+    height: 29px;
+    padding: 8px;
+    font-family: 'Figtree-ExtraBold';
+    border-radius: 4px;
+}
+
+.card .author{
+    display: flex;
+    position: relative;   
+    align-items: center;
+}
+
+@media screen and (max-width: 390px) {
+    .card{
+        height: 501px;
+        width: 327px;
+    }
+
+    .card .blog-image img{
+        width: 279px;
+        height: 200px;
+        border-radius: px;
+    }
+}
+
